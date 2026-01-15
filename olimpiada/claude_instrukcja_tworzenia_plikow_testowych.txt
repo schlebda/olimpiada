@@ -1,0 +1,2 @@
+W pliku XX-OIJ/etap1/chwasty/testy_iloczyn.txt masz dane testowe - 100 par wejście/wyjście. Stwórz na ich podstawie pliki testowe dokładnie w ten sam sposób jak są zrobione np. w katalogu XVIII-OIJ/domek/dom_tests/ - czyli osobny plik dla każdego testu
+dla wejścia (np. ilo0a.in) i dla wyjścia (np. ilo0a.out). Pliki zapisz w katalogu XX-OIJ/etap1/iloczyn/ilo_tests

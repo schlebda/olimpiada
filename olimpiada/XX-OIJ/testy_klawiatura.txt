@@ -1,0 +1,1000 @@
+TESTY - Zepsuta klawiatura
+=================
+
+=== Para 1 ===
+
+WEJŚCIE:
+zadanie
+
+
+WYJŚCIE:
+aanie
+
+
+=== Para 2 ===
+
+WEJŚCIE:
+informatyka
+
+
+WYJŚCIE:
+informatyka
+
+
+=== Para 3 ===
+
+WEJŚCIE:
+abcdabc
+
+
+WYJŚCIE:
+ababc
+
+
+=== Para 4 ===
+
+WEJŚCIE:
+abcdd
+
+
+WYJŚCIE:
+a
+
+
+=== Para 5 ===
+
+WEJŚCIE:
+dddabcd
+
+
+WYJŚCIE:
+ab
+
+
+=== Para 6 ===
+
+WEJŚCIE:
+a
+
+
+WYJŚCIE:
+a
+
+
+=== Para 7 ===
+
+WEJŚCIE:
+d
+
+
+WYJŚCIE:
+
+
+
+=== Para 8 ===
+
+WEJŚCIE:
+ad
+
+
+WYJŚCIE:
+
+
+
+=== Para 9 ===
+
+WEJŚCIE:
+da
+
+
+WYJŚCIE:
+a
+
+
+=== Para 10 ===
+
+WEJŚCIE:
+aaa
+
+
+WYJŚCIE:
+aaa
+
+
+=== Para 11 ===
+
+WEJŚCIE:
+aaaddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 12 ===
+
+WEJŚCIE:
+adadad
+
+
+WYJŚCIE:
+
+
+
+=== Para 13 ===
+
+WEJŚCIE:
+aadaad
+
+
+WYJŚCIE:
+aa
+
+
+=== Para 14 ===
+
+WEJŚCIE:
+dadadada
+
+
+WYJŚCIE:
+
+
+
+=== Para 15 ===
+
+WEJŚCIE:
+aaaaaaaaaa
+
+
+WYJŚCIE:
+aaaaaaaaaa
+
+
+=== Para 16 ===
+
+WEJŚCIE:
+abc
+
+
+WYJŚCIE:
+abc
+
+
+=== Para 17 ===
+
+WEJŚCIE:
+abcd
+
+
+WYJŚCIE:
+ab
+
+
+=== Para 18 ===
+
+WEJŚCIE:
+abcabc
+
+
+WYJŚCIE:
+abcabc
+
+
+=== Para 19 ===
+
+WEJŚCIE:
+abcabcd
+
+
+WYJŚCIE:
+abcab
+
+
+=== Para 20 ===
+
+WEJŚCIE:
+abcdabcd
+
+
+WYJŚCIE:
+abab
+
+
+=== Para 21 ===
+
+WEJŚCIE:
+cbacbad
+
+
+WYJŚCIE:
+cbacba
+
+
+=== Para 22 ===
+
+WEJŚCIE:
+abcdddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 23 ===
+
+WEJŚCIE:
+aabbccdd
+
+
+WYJŚCIE:
+aabba
+
+
+=== Para 24 ===
+
+WEJŚCIE:
+abcdefg
+
+
+WYJŚCIE:
+abcefg
+
+
+=== Para 25 ===
+
+WEJŚCIE:
+abcdefgd
+
+
+WYJŚCIE:
+abcefg
+
+
+=== Para 26 ===
+
+WEJŚCIE:
+zyxwvutsrqponmlkjihgfedcba
+
+
+WYJŚCIE:
+yxwvutsrqponmlkjihgfecba
+
+
+=== Para 27 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyz
+
+
+WYJŚCIE:
+abcefghijklmnopqrstuvwxyz
+
+
+=== Para 28 ===
+
+WEJŚCIE:
+dddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 29 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzd
+
+
+WYJŚCIE:
+abcefghijklmnopqrstuvwxy
+
+
+=== Para 30 ===
+
+WEJŚCIE:
+programming
+
+
+WYJŚCIE:
+programming
+
+
+=== Para 31 ===
+
+WEJŚCIE:
+programmingd
+
+
+WYJŚCIE:
+programmig
+
+
+=== Para 32 ===
+
+WEJŚCIE:
+hello
+
+
+WYJŚCIE:
+hello
+
+
+=== Para 33 ===
+
+WEJŚCIE:
+hellod
+
+
+WYJŚCIE:
+hell
+
+
+=== Para 34 ===
+
+WEJŚCIE:
+worldddd
+
+
+WYJŚCIE:
+wol
+
+
+=== Para 35 ===
+
+WEJŚCIE:
+python
+
+
+WYJŚCIE:
+python
+
+
+=== Para 36 ===
+
+WEJŚCIE:
+pythonddd
+
+
+WYJŚCIE:
+pyt
+
+
+=== Para 37 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzdddddddddd
+
+
+WYJŚCIE:
+abcefghijklmnopqrstu
+
+
+=== Para 38 ===
+
+WEJŚCIE:
+aaaaaaddddd
+
+
+WYJŚCIE:
+a
+
+
+=== Para 39 ===
+
+WEJŚCIE:
+abababababd
+
+
+WYJŚCIE:
+ababababa
+
+
+=== Para 40 ===
+
+WEJŚCIE:
+adbdcdadbdcd
+
+
+WYJŚCIE:
+
+
+
+=== Para 41 ===
+
+WEJŚCIE:
+xyzxyzxyzd
+
+
+WYJŚCIE:
+xyzxyzxy
+
+
+=== Para 42 ===
+
+WEJŚCIE:
+abcabcabcdd
+
+
+WYJŚCIE:
+abcabcaba
+
+
+=== Para 43 ===
+
+WEJŚCIE:
+dddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 44 ===
+
+WEJŚCIE:
+addddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 45 ===
+
+WEJŚCIE:
+aaabbbcccddd
+
+
+WYJŚCIE:
+aaabbba
+
+
+=== Para 46 ===
+
+WEJŚCIE:
+zzzzaaaadd
+
+
+WYJŚCIE:
+aaaa
+
+
+=== Para 47 ===
+
+WEJŚCIE:
+qwertyuiopd
+
+
+WYJŚCIE:
+qwertiop
+
+
+=== Para 48 ===
+
+WEJŚCIE:
+asdfghjkld
+
+
+WYJŚCIE:
+asdfghjkl
+
+
+=== Para 49 ===
+
+WEJŚCIE:
+zxcvbnmd
+
+
+WYJŚCIE:
+zxcvbnm
+
+
+=== Para 50 ===
+
+WEJŚCIE:
+olympiad
+
+
+WYJŚCIE:
+olympia
+
+
+=== Para 51 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzd
+
+
+WYJŚCIE:
+abcdefghijklmnopqrstuvwxyzabcefghijklmnopqrstuvwxy
+
+
+=== Para 52 ===
+
+WEJŚCIE:
+aaaaaaaaaaaaaaaaaaaadddddddddd
+
+
+WYJŚCIE:
+aaaaaaaaaa
+
+
+=== Para 53 ===
+
+WEJŚCIE:
+abababababababababababd
+
+
+WYJŚCIE:
+ababababababababababa
+
+
+=== Para 54 ===
+
+WEJŚCIE:
+aaabbbaaabbbaaabbbddd
+
+
+WYJŚCIE:
+aaabbbaaabbbaaabba
+
+
+=== Para 55 ===
+
+WEJŚCIE:
+zyxwvutsrqponmlkjihgfedcbadd
+
+
+WYJŚCIE:
+yxwvutsrqponmlkjihgfecba
+
+
+=== Para 56 ===
+
+WEJŚCIE:
+dddddddddddddddddddddddddddddabcd
+
+
+WYJŚCIE:
+ab
+
+
+=== Para 57 ===
+
+WEJŚCIE:
+abcdefgddddddd
+
+
+WYJŚCIE:
+a
+
+
+=== Para 58 ===
+
+WEJŚCIE:
+aaaaaabbbbbbccccccdddddd
+
+
+WYJŚCIE:
+aaaaaabbbbba
+
+
+=== Para 59 ===
+
+WEJŚCIE:
+xxxxxyyyyyzzzzzd
+
+
+WYJŚCIE:
+xxxxxyyyyyzzzz
+
+
+=== Para 60 ===
+
+WEJŚCIE:
+abcddcba
+
+
+WYJŚCIE:
+abcba
+
+
+=== Para 61 ===
+
+WEJŚCIE:
+adbdcdddadbdcddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 62 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyz
+
+
+WYJŚCIE:
+abcefghijklmnopqrstuvwxyz
+
+
+=== Para 63 ===
+
+WEJŚCIE:
+zzzzzzzzzzd
+
+
+WYJŚCIE:
+zzzzzzzzz
+
+
+=== Para 64 ===
+
+WEJŚCIE:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+
+
+WYJŚCIE:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+
+=== Para 65 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzzyxwvutsrqponmlkjihgfedcbad
+
+
+WYJŚCIE:
+abcdefghijklmnopqrstuvwxyzzyxwvutsrqponmlkjihgfedcba
+
+
+=== Para 66 ===
+
+WEJŚCIE:
+olympiadaddddd
+
+
+WYJŚCIE:
+olymp
+
+
+=== Para 67 ===
+
+WEJŚCIE:
+bajtekdd
+
+
+WYJŚCIE:
+bajte
+
+
+=== Para 68 ===
+
+WEJŚCIE:
+programowaniedddddddddddd
+
+
+WYJŚCIE:
+programo
+
+
+=== Para 69 ===
+
+WEJŚCIE:
+konkursddddd
+
+
+WYJŚCIE:
+konku
+
+
+=== Para 70 ===
+
+WEJŚCIE:
+algorytmdddd
+
+
+WYJŚCIE:
+algort
+
+
+=== Para 71 ===
+
+WEJŚCIE:
+strukturaddddddd
+
+
+WYJŚCIE:
+struk
+
+
+=== Para 72 ===
+
+WEJŚCIE:
+rekurencjadddddddddd
+
+
+WYJŚCIE:
+reku
+
+
+=== Para 73 ===
+
+WEJŚCIE:
+dynamicznedddddddddddd
+
+
+WYJŚCIE:
+dyna
+
+
+=== Para 74 ===
+
+WEJŚCIE:
+zachlanneddddddddd
+
+
+WYJŚCIE:
+zach
+
+
+=== Para 75 ===
+
+WEJŚCIE:
+sortowanieddddddd
+
+
+WYJŚCIE:
+sorto
+
+
+=== Para 76 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+abcefghijklmnopqrstuvwabcefghijklmnopqrstuvwabcefghijklmnopqrstuv
+
+
+=== Para 77 ===
+
+WEJŚCIE:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+
+WYJŚCIE:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+
+=== Para 78 ===
+
+WEJŚCIE:
+ababababababababababababababababababababababababababababababababababababababababababababababababababd
+
+
+WYJŚCIE:
+abababababababababababababababababababababababababababababababababababababababababababababababababa
+
+
+=== Para 79 ===
+
+WEJŚCIE:
+abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 80 ===
+
+WEJŚCIE:
+zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzdddddddddddddddddddddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 81 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz
+
+
+WYJŚCIE:
+abcefghijklmnopqrstuvwxyzabcefghijklmnopqrstuvwxyzabcefghijklmnopqrstuvwxyzabcefghijklmnopqrstuvwxyzabcefghijklmnopqrstuvwxyz
+
+
+=== Para 82 ===
+
+WEJŚCIE:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 83 ===
+
+WEJŚCIE:
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababd
+
+
+WYJŚCIE:
+ababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa
+
+
+=== Para 84 ===
+
+WEJŚCIE:
+aaabbbcccaaabbbcccaaabbbcccdddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 85 ===
+
+WEJŚCIE:
+xyzxyzxyzxyzxyzdddddddddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 86 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzdddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+abcefg
+
+
+=== Para 87 ===
+
+WEJŚCIE:
+zyxwvutsrqponmlkjihgfedcbadddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+yxwvutsrqponmlkjihgfecba
+
+
+=== Para 88 ===
+
+WEJŚCIE:
+aaaabbbbccccdddddddddddd
+
+
+WYJŚCIE:
+aaaa
+
+
+=== Para 89 ===
+
+WEJŚCIE:
+abcdabcdabcdabcddddddddddddddd
+
+
+WYJŚCIE:
+abababa
+
+
+=== Para 90 ===
+
+WEJŚCIE:
+qwertyuiopasdfghjklzxcvbnm
+
+
+WYJŚCIE:
+qwertyuiopasdfghjklzxcvbnm
+
+
+=== Para 91 ===
+
+WEJŚCIE:
+qwertyuiopasdfghjklzxcvbnmd
+
+
+WYJŚCIE:
+qwertyuiopasdfghjklzxcvbnm
+
+
+=== Para 92 ===
+
+WEJŚCIE:
+qwertyuiopasdfghjklzxcvbnmdddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+qwertyuiopasdfghjklzxcvbn
+
+
+=== Para 93 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:
+
+
+
+=== Para 94 ===
+
+WEJŚCIE:
+olimpiada
+
+
+WYJŚCIE:
+olimpiaa
+
+
+=== Para 95 ===
+
+WEJŚCIE:
+informatycznadddddddddddd
+
+
+WYJŚCIE:
+informatyc
+
+
+=== Para 96 ===
+
+WEJŚCIE:
+bajtocjadddddd
+
+
+WYJŚCIE:
+bajtoc
+
+
+=== Para 97 ===
+
+WEJŚCIE:
+algorytmikaddddddddd
+
+
+WYJŚCIE:
+algorytmi
+
+
+=== Para 98 ===
+
+WEJŚCIE:
+programistaddddddddd
+
+
+WYJŚCIE:
+programis
+
+
+=== Para 99 ===
+
+WEJŚCIE:
+konkurencjadddddddddd
+
+
+WYJŚCIE:
+konkurenc
+
+
+=== Para 100 ===
+
+WEJŚCIE:
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+
+
+WYJŚCIE:

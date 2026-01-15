@@ -1,0 +1,6 @@
+print("Podaj kwotę rachunku: ")
+r = int(input())
+print("Wybierz procent napiwku: ")
+n = int(input())
+print("Całkowita kwota do zapłaty: ")
+print(r+r*n/100)

@@ -1,0 +1,620 @@
+TESTY - Skoki na szachownicy
+============================
+
+=== Test 1 - przykład z treści (zostaje na planszy) ===
+
+WEJŚCIE:
+d 4
+3
+G
+G
+P
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: d4 → d5 (góra) → d6 (góra) → e6 (prawo), wszystkie pola na szachownicy
+
+=== Test 2 - przykład z treści (wychodzi poza planszę) ===
+
+WEJŚCIE:
+a 1
+2
+L
+D
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: a1 → próba wyjścia w lewo poza kolumnę 'a'
+
+=== Test 3 - pozostaje na miejscu ===
+
+WEJŚCIE:
+d 4
+4
+G
+D
+L
+P
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: d4 → d5 → d4 → c4 → d4, wraca na początek
+
+=== Test 4 - wyjście przez górną krawędź ===
+
+WEJŚCIE:
+e 8
+1
+G
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: e8 → próba wyjścia powyżej wiersza 8
+
+=== Test 5 - wyjście przez dolną krawędź ===
+
+WEJŚCIE:
+c 1
+1
+D
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: c1 → próba wyjścia poniżej wiersza 1
+
+=== Test 6 - wyjście przez prawą krawędź ===
+
+WEJŚCIE:
+h 5
+1
+P
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: h5 → próba wyjścia poza kolumnę 'h'
+
+=== Test 7 - wyjście przez lewą krawędź ===
+
+WEJŚCIE:
+a 3
+1
+L
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: a3 → próba wyjścia poza kolumnę 'a'
+
+=== Test 8 - róg lewy dolny, zostaje ===
+
+WEJŚCIE:
+a 1
+2
+G
+P
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: a1 → a2 → b2
+
+=== Test 9 - róg prawy górny, zostaje ===
+
+WEJŚCIE:
+h 8
+2
+D
+L
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: h8 → h7 → g7
+
+=== Test 10 - długa trasa po obwodzie ===
+
+WEJŚCIE:
+a 1
+14
+P
+P
+P
+P
+P
+P
+P
+G
+G
+G
+G
+G
+G
+G
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: z a1 do h1, potem do h8
+
+=== Test 11 - długa trasa, wychodzi ===
+
+WEJŚCIE:
+a 1
+15
+P
+P
+P
+P
+P
+P
+P
+G
+G
+G
+G
+G
+G
+G
+G
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: próba wyjścia powyżej wiersza 8
+
+=== Test 12 - same góry z centrum ===
+
+WEJŚCIE:
+d 4
+4
+G
+G
+G
+G
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: d4 → d5 → d6 → d7 → d8
+
+=== Test 13 - o jeden za dużo góry ===
+
+WEJŚCIE:
+d 4
+5
+G
+G
+G
+G
+G
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: po dojściu do d8 próba wyjścia wyżej
+
+=== Test 14 - same doły z centrum ===
+
+WEJŚCIE:
+e 5
+4
+D
+D
+D
+D
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: e5 → e4 → e3 → e2 → e1
+
+=== Test 15 - o jeden za dużo dołu ===
+
+WEJŚCIE:
+e 5
+5
+D
+D
+D
+D
+D
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: po dojściu do e1 próba wyjścia niżej
+
+=== Test 16 - same prawe z centrum ===
+
+WEJŚCIE:
+d 4
+4
+P
+P
+P
+P
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: d4 → e4 → f4 → g4 → h4
+
+=== Test 17 - o jeden za dużo w prawo ===
+
+WEJŚCIE:
+d 4
+5
+P
+P
+P
+P
+P
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: po dojściu do h4 próba wyjścia poza kolumnę h
+
+=== Test 18 - same lewe z centrum ===
+
+WEJŚCIE:
+e 4
+4
+L
+L
+L
+L
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: e4 → d4 → c4 → b4 → a4
+
+=== Test 19 - o jeden za dużo w lewo ===
+
+WEJŚCIE:
+e 4
+5
+L
+L
+L
+L
+L
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: po dojściu do a4 próba wyjścia poza kolumnę a
+
+=== Test 20 - maksymalna liczba skoków, zostaje ===
+
+WEJŚCIE:
+d 4
+100
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+G
+D
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: 50 razy góra-dół, pozostaje w d4
+
+=== Test 21 - spirala do środka ===
+
+WEJŚCIE:
+a 1
+12
+P
+P
+P
+G
+G
+G
+L
+L
+L
+D
+D
+D
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: spirala 4x4, kończy w b2
+
+=== Test 22 - ścieżka do naprzeciwległego rogu ===
+
+WEJŚCIE:
+a 1
+14
+P
+P
+P
+P
+P
+P
+P
+G
+G
+G
+G
+G
+G
+G
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: a1 → h1 → h8
+
+=== Test 23 - jeden skok, kolumna a ===
+
+WEJŚCIE:
+a 5
+1
+G
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: a5 → a6
+
+=== Test 24 - jeden skok, kolumna h ===
+
+WEJŚCIE:
+h 3
+1
+D
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: h3 → h2
+
+=== Test 25 - jeden skok, wiersz 1 ===
+
+WEJŚCIE:
+c 1
+1
+P
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: c1 → d1
+
+=== Test 26 - jeden skok, wiersz 8 ===
+
+WEJŚCIE:
+f 8
+1
+L
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: f8 → e8
+
+=== Test 27 - duży kwadrat ===
+
+WEJŚCIE:
+c 3
+16
+P
+P
+P
+G
+G
+G
+L
+L
+L
+D
+D
+D
+L
+D
+P
+G
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: kwadrat 4x4 + dodatkowe ruchy, kończy w c3
+
+=== Test 28 - dokładnie do rogu ===
+
+WEJŚCIE:
+a 1
+7
+P
+G
+P
+G
+P
+G
+P
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: a1 → d4, zygzak
+
+=== Test 29 - minimalnie za daleko z rogu ===
+
+WEJŚCIE:
+a 1
+8
+P
+P
+P
+P
+P
+P
+P
+P
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: próba wyjścia poza kolumnę h
+
+=== Test 30 - krzyż przez centrum ===
+
+WEJŚCIE:
+d 4
+8
+G
+G
+D
+D
+P
+P
+L
+L
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: d4 → d6 → d4 → f4 → d4
+
+=== Test 31 - maksymalny dystans bez wyjścia ===
+
+WEJŚCIE:
+a 1
+14
+P
+P
+P
+P
+P
+P
+P
+G
+G
+G
+G
+G
+G
+G
+
+WYJŚCIE:
+TAK
+
+WYJAŚNIENIE: przekątna całej szachownicy
+
+=== Test 32 - minimum jeden skok za dużo ===
+
+WEJŚCIE:
+h 8
+1
+P
+
+WYJŚCIE:
+NIE
+
+WYJAŚNIENIE: z prawego górnego rogu w prawo

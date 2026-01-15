@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabliczka Mnożenia</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .effect {
+          position: absolute;
+          font-size: 10rem;
+          z-index: 10;
+          animation: float 2s ease-out forwards;
+        }
+        @keyframes float {
+          from { opacity: 1; transform: translateY(0); }
+          to { opacity: 0; transform: translateY(-100px); }
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, button {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        input {
+            width: 200px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        #startButton {
+            display: block;
+            margin: 0 auto;
+            width: 200px;
+        }
+        #gameSetup, #gameArea {
+            margin-top: 20px;
+        }
+        #question {
+            font-size: 40px;
+            text-align: center;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        #answersGrid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        .answer-btn {
+            padding: 10px;
+            font-size: 18px;
+            text-align: center;
+            min-width: 80px;
+            flex: 0 0 auto;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 4px;
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            background-color: #2ecc71;
+            color: white;
+        }
+        .incorrect {
+            background-color: #e74c3c;
+            color: white;
+        }
+        #feedback {
+            margin-top: 15px;
+            padding: 10px;
+            text-align: center;
+        }
+        #statistics {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            display: none;
+            text-align: center;
+        }
+        .stats-item {
+            margin: 10px 0;
+        }
+        #scoresModal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.4);
+        }
+        .modal-content {
+            background-color: white;
+            margin: 10% auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .close:hover {
+            color: #333;
+        }
+        .scores-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .scores-table th, .scores-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        .scores-table th {
+            background-color: #f2f2f2;
+            position: sticky;
+            top: 0;
+        }
+        .scores-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .scores-table tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Tabliczka Mnożenia</h1>
+
+        <div id="gameSetup">
+            <div class="form-group">
+                <label for="playerName">Podaj swoje imię lub ksywkę:</label>
+                <input type="text" id="playerName" required>
+            </div>
+            <div class="form-group">
+                <label for="rangeInput">Wybierz zakres tabliczki mnożenia:</label>
+                <input type="number" id="rangeInput" min="10" max="100" value="100" required>
+            </div>
+            <div class="form-group">
+                <label for="gridSizeInput">Wybierz ilość odpowiedzi do wyboru:</label>
+                <input type="number" id="gridSizeInput" min="4" max="20" value="4" required>
+            </div>
+            <div class="form-group">
+                <label for="questionCountInput">Wybierz ilość pytań:</label>
+                <input type="number" id="questionCountInput" min="1" max="100" value="10" required>
+            </div>
+            <button id="startButton">Rozpocznij grę</button>
+            <button id="showScoresButton" style="display: block; margin: 15px auto 0; width: 200px;">Pokaż najlepsze wyniki</button>
+        </div>
+
+        <div id="gameArea" style="display: none;">
+            <div id="question"></div>
+            <div id="questionsRemaining" style="text-align: center; margin-bottom: 10px;"></div>
+            <div id="answersGrid"></div>
+            <div id="result"></div>
+            <div id="feedback"></div>
+            <button id="nextButton" style="display: none; margin-top: 15px; width: 100%;">Następne pytanie</button>
+            <button id="endGameButton" style="margin-top: 15px; width: 100%;">Zakończ grę (Q)</button>
+        </div>
+
+        <div id="statistics">
+            <h2>Twoje wyniki</h2>
+            <div id="statsName" class="stats-item"></div>
+            <div id="statsScore" class="stats-item"></div>
+            <div id="statsPercentage" class="stats-item"></div>
+            <div id="statsTime" class="stats-item"></div>
+            <div style="margin-top: 15px;">
+                <button id="playAgainButton" style="margin-right: 10px;">Zagraj jeszcze raz</button>
+                <button id="showScoresFromStatsButton">Pokaż najlepsze wyniki</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal z tabelą wyników -->
+    <div id="scoresModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Najlepsze wyniki</h2>
+            <div id="scoresTableContainer">
+                <p>Ładowanie wyników...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Zmienne gry
+        let questionsCounter = 0;
+        let correctAnswers = 0;
+        let times = [];
+        let playerName = '';
+        let range = 0;
+        let gridSize = 12;
+        let questionCount = 10;
+        let number1 = 0;
+        let number2 = 0;
+        let correctResult = 0;
+        let startTime = 0;
+        let endTime = 0;
+
+        // Elementy DOM
+        const gameSetupDiv = document.getElementById('gameSetup');
+        const gameAreaDiv = document.getElementById('gameArea');
+        const statisticsDiv = document.getElementById('statistics');
+        const questionDiv = document.getElementById('question');
+        const answersGridDiv = document.getElementById('answersGrid');
+        const resultDiv = document.getElementById('result');
+        const feedbackDiv = document.getElementById('feedback');
+        const playerNameInput = document.getElementById('playerName');
+        const rangeInput = document.getElementById('rangeInput');
+        const gridSizeInput = document.getElementById('gridSizeInput');
+        const questionCountInput = document.getElementById('questionCountInput');
+        const startButton = document.getElementById('startButton');
+        const nextButton = document.getElementById('nextButton');
+        const endGameButton = document.getElementById('endGameButton');
+        const playAgainButton = document.getElementById('playAgainButton');
+
+        function showEffect(html, position) {
+          const effect = document.createElement('div');
+          effect.className = 'effect';
+          effect.style[position] = '15vw';
+          effect.style.top = '25vh';
+          effect.innerHTML = html;
+          document.body.appendChild(effect);
+          setTimeout(() => document.body.removeChild(effect), 2000);
+        }
+
+        // Funkcja rozpoczynająca grę
+        function startGame() {
+            playerName = playerNameInput.value.trim() || 'Gracz';
+            range = parseInt(rangeInput.value) || 100;
+            gridSize = parseInt(gridSizeInput.value) || 12;
+            questionCount = parseInt(questionCountInput.value) || 10;
+
+            // Ograniczenie wartości
+            if (gridSize < 4) gridSize = 4;
+            if (gridSize > 20) gridSize = 20;
+            if (questionCount < 1) questionCount = 1;
+            if (questionCount > 100) questionCount = 100;
+
+            correctAnswers = 0;
+            questionsCounter = 0;
+            times = [];
+
+            gameSetupDiv.style.display = 'none';
+            gameAreaDiv.style.display = 'block';
+            statisticsDiv.style.display = 'none';
+
+            // Aktualizacja informacji o pozostałych pytaniach
+            updateRemainingQuestions();
+
+            generateQuestion();
+        }
+
+        // Aktualizacja informacji o pozostałych pytaniach
+        function updateRemainingQuestions() {
+            const remainingDiv = document.getElementById('questionsRemaining');
+            const remaining = questionCount - questionsCounter;
+            remainingDiv.textContent = `Pozostało pytań: ${remaining > 0 ? remaining : 0}`;
+        }
+
+        // Generowanie nowego pytania
+        function generateQuestion() {
+            // Sprawdź, czy osiągnięto limit pytań
+            if (questionsCounter >= questionCount) {
+                endGame();
+                return;
+            }
+
+            resultDiv.style.display = 'none';
+            feedbackDiv.textContent = '';
+            nextButton.style.display = 'none';
+
+            // Generuj liczby w zakresie 2-10
+            while(true) {
+                number1 = getRandomInt(2, 10);
+                number2 = getRandomInt(2, 10);
+                correctResult = number1 * number2;
+
+                if (correctResult <= range) {
+                    break;
+                }
+            }
+
+            questionDiv.textContent = `${number1} × ${number2} = ?`;
+
+            // Generuj przyciski z odpowiedziami
+            generateAnswerButtons();
+
+            // Rozpocznij mierzenie czasu
+            startTime = performance.now();
+        }
+
+        // Generowanie przycisków z odpowiedziami
+        function generateAnswerButtons() {
+            answersGridDiv.innerHTML = '';
+
+            // Stwórz zestaw możliwych odpowiedzi (wyłączając 1 z tabliczki mnożenia)
+            let possibleAnswers = [];
+            for (let i = 2; i <= 10; i++) {
+                for (let j = 2; j <= 10; j++) {
+                    const product = i * j;
+                    if (product <= range && !possibleAnswers.includes(product)) {
+                        possibleAnswers.push(product);
+                    }
+                }
+            }
+
+            // Upewnij się, że prawidłowa odpowiedź jest w zestawie
+            if (!possibleAnswers.includes(correctResult)) {
+                possibleAnswers.push(correctResult);
+            }
+
+            // Losowo wybierz odpowiedzi (w ilości określonej przez gridSize)
+            let selectedAnswers = [correctResult]; // Zawsze uwzględnij prawidłową odpowiedź
+            possibleAnswers = possibleAnswers.filter(answer => answer !== correctResult);
+
+            // Losowo wybierz pozostałe odpowiedzi
+            while (selectedAnswers.length < gridSize && possibleAnswers.length > 0) {
+                const randomIndex = Math.floor(Math.random() * possibleAnswers.length);
+                selectedAnswers.push(possibleAnswers[randomIndex]);
+                possibleAnswers.splice(randomIndex, 1);
+            }
+
+            // Pomieszaj odpowiedzi
+            shuffleArray(selectedAnswers);
+
+            // Stwórz przyciski
+            selectedAnswers.forEach(answer => {
+                const button = document.createElement('button');
+                button.textContent = answer;
+                button.classList.add('answer-btn');
+                button.addEventListener('click', () => checkAnswer(answer));
+                answersGridDiv.appendChild(button);
+            });
+        }
+
+        // Sprawdzanie odpowiedzi
+        function checkAnswer(answer) {
+            endTime = performance.now();
+            const actualTime = (endTime - startTime) / 1000; // Konwersja na sekundy
+            times.push(actualTime);
+            questionsCounter++;
+
+            if (answer === correctResult) {
+                correctAnswers++;
+                resultDiv.textContent = `Dobrze Ci poszło ${playerName}!`;
+                resultDiv.className = 'correct';
+                showEffect('🦄', 'right');
+            } else {
+                resultDiv.textContent = `Niestety źle ${playerName}, prawidłowa odpowiedź to: ${correctResult}`;
+                resultDiv.className = 'incorrect';
+                showEffect('😢', 'left');
+            }
+
+            feedbackDiv.textContent = `Czas odpowiedzi: ${actualTime.toFixed(2)}s`;
+            resultDiv.style.display = 'block';
+
+            // Aktualizacja informacji o pozostałych pytaniach
+            updateRemainingQuestions();
+
+            // Sprawdź, czy osiągnięto limit pytań
+            if (questionsCounter >= questionCount) {
+                nextButton.style.display = 'none';
+                setTimeout(endGame, 1500); // Automatycznie zakończ grę po 1.5 sekundy
+            } else {
+                nextButton.style.display = 'block';
+            }
+
+            // Wyłącz przyciski odpowiedzi
+            const buttons = answersGridDiv.querySelectorAll('button');
+            buttons.forEach(button => {
+                button.disabled = true;
+                if (parseInt(button.textContent) === correctResult) {
+                    button.style.backgroundColor = '#2ecc71';
+                } else if (parseInt(button.textContent) === answer && answer !== correctResult) {
+                    button.style.backgroundColor = '#e74c3c';
+                }
+            });
+        }
+
+        // Zakończenie gry i pokazanie statystyk
+        function endGame() {
+            gameAreaDiv.style.display = 'none';
+            statisticsDiv.style.display = 'block';
+
+            document.getElementById('statsName').textContent = `Gracz: ${playerName}`;
+
+            if (questionsCounter > 0) {
+                const percentage = (correctAnswers / questionsCounter * 100).toFixed(2);
+                document.getElementById('statsScore').textContent = `Wynik: ${correctAnswers}/${questionsCounter}`;
+                document.getElementById('statsPercentage').textContent = `Procent poprawnych odpowiedzi: ${percentage}%`;
+
+                if (times.length > 0) {
+                    const averageTime = (times.reduce((sum, time) => sum + time, 0) / times.length).toFixed(2);
+                    document.getElementById('statsTime').textContent = `Średni czas odpowiedzi: ${averageTime}s`;
+
+                    // Zapisz wynik na lokalnym serwerze
+                    fetch('http://localhost:5000/submit', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            name: playerName,
+                            correct: correctAnswers,
+                            total: questionsCounter,
+                            percent: percentage,
+                            avgTime: averageTime,
+                            range: range,
+                            questionCount: questionCount
+                        })
+                    })
+                    .then(res => res.json())
+                    .then(data => {
+                        console.log('Zapisano wynik:', data);
+                    })
+                    .catch(err => {
+                        console.error('Błąd zapisu:', err);
+                    });
+                }
+            } else {
+                document.getElementById('statsScore').textContent = 'Brak odpowiedzi';
+                document.getElementById('statsPercentage').textContent = '';
+                document.getElementById('statsTime').textContent = '';
+            }
+        }
+
+        // Pomocnicze funkcje
+        function getRandomInt(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+            return array;
+        }
+
+        // Wyświetlanie tabeli najlepszych wyników
+        function showBestScores() {
+            // Pokaż modal
+            const modal = document.getElementById('scoresModal');
+            const tableContainer = document.getElementById('scoresTableContainer');
+            modal.style.display = 'block';
+
+            // Pokaż komunikat o ładowaniu
+            tableContainer.innerHTML = '<p>Ładowanie wyników...</p>';
+
+            // Pobierz dane z serwera
+            fetch('http://localhost:5000/results')
+                .then(response => response.json())
+                .then(results => {
+                    if (results.length === 0) {
+                        tableContainer.innerHTML = '<p>Brak zapisanych wyników.</p>';
+                        return;
+                    }
+
+                    // Sortuj wyniki według procentu poprawnych odpowiedzi (od najwyższego)
+                    results.sort((a, b) => parseFloat(b.percent) - parseFloat(a.percent));
+
+                    // Weź 20 najlepszych wyników
+                    const bestResults = results.slice(0, 20);
+
+                    // Utwórz tabelę HTML
+                    let tableHTML = `
+                        <table class="scores-table">
+                            <thead>
+                                <tr>
+                                    <th>Miejsce</th>
+                                    <th>Data</th>
+                                    <th>Gracz</th>
+                                    <th>Wynik</th>
+                                    <th>Procent</th>
+                                    <th>Śr. czas</th>
+                                    <th>Pytania</th>
+                                    <th>Zakres</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                    `;
+
+                    // Dodaj wiersze z wynikami
+                    bestResults.forEach((result, index) => {
+                        const date = new Date(result.timestamp).toLocaleString();
+                        tableHTML += `
+                            <tr>
+                                <td>${index + 1}</td>
+                                <td>${date}</td>
+                                <td>${result.name}</td>
+                                <td>${result.correct}/${result.total}</td>
+                                <td>${result.percent}%</td>
+                                <td>${result.avgTime}s</td>
+                                <td>${result.total}</td>
+                                <td>${result.range}</td>
+                            </tr>
+                        `;
+                    });
+
+                    tableHTML += `
+                            </tbody>
+                        </table>
+                    `;
+
+                    // Wstaw tabelę do kontenera
+                    tableContainer.innerHTML = tableHTML;
+                })
+                .catch(error => {
+                    console.error('Błąd pobierania wyników:', error);
+                    tableContainer.innerHTML = `
+                        <p>Błąd podczas pobierania wyników. Upewnij się, że serwer jest uruchomiony.</p>
+                        <p>Szczegóły błędu: ${error.message}</p>
+                    `;
+                });
+        }
+
+        // Zamykanie modalu z wynikami
+        function closeScoresModal() {
+            document.getElementById('scoresModal').style.display = 'none';
+        }
+
+        // Nasłuchiwacze zdarzeń
+        startButton.addEventListener('click', startGame);
+        nextButton.addEventListener('click', generateQuestion);
+        endGameButton.addEventListener('click', endGame);
+        playAgainButton.addEventListener('click', () => {
+            statisticsDiv.style.display = 'none';
+            gameSetupDiv.style.display = 'block';
+        });
+
+        // Przyciski do wyświetlania tabeli wyników
+        document.getElementById('showScoresButton').addEventListener('click', showBestScores);
+        document.getElementById('showScoresFromStatsButton').addEventListener('click', showBestScores);
+
+        // Zamykanie modalu z wynikami
+        document.querySelector('.close').addEventListener('click', closeScoresModal);
+        window.addEventListener('click', (event) => {
+            const modal = document.getElementById('scoresModal');
+            if (event.target === modal) {
+                closeScoresModal();
+            }
+        });
+
+        // Obsługa przycisku Q do zakończenia gry
+        document.addEventListener('keydown', (event) => {
+            if (event.key.toLowerCase() === 'q' && gameAreaDiv.style.display !== 'none') {
+                endGame();
+            }
+        });
+    </script>
+</body>
+</html>

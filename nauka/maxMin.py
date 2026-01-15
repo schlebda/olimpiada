@@ -1,0 +1,6 @@
+a, b, c = input().split()
+x = int(a)
+y =  int(b)
+z = int(c)
+print(max(x, y, z))
+print(min(x, y, z))

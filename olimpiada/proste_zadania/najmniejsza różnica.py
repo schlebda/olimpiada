@@ -1,0 +1,6 @@
+A, B, C = map(int,input().split())
+ruznicAC = abs(A - C)
+ruznicAB = abs(A - B)
+ruznicCB = abs(C - B)
+najmniejsza = min(ruznicAB ,ruznicAC ,ruznicCB)
+print(najmniejsza)

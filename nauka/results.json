@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Adam",
+    "correct": 8,
+    "total": 10,
+    "percent": "80.00",
+    "avgTime": "2.34",
+    "range": 100,
+    "questionCount": 10,
+    "timestamp": "2025-05-15T01:06:33.728300"
+  },
+  {
+    "name": "Król BUL",
+    "correct": 5,
+    "total": 5,
+    "percent": "100.00",
+    "avgTime": "1.30",
+    "range": 100,
+    "questionCount": 5,
+    "timestamp": "2025-05-15T01:18:27.728003"
+  },
+  {
+    "name": "TATA",
+    "correct": 9,
+    "total": 10,
+    "percent": "90.00",
+    "avgTime": "1.23",
+    "range": 100,
+    "questionCount": 10,
+    "timestamp": "2025-05-15T01:20:14.246776"
+  },
+  {
+    "name": "Krul Bul",
+    "correct": 4,
+    "total": 5,
+    "percent": "80.00",
+    "avgTime": "1.40",
+    "range": 100,
+    "questionCount": 5,
+    "timestamp": "2025-05-16T01:02:27.339379"
+  },
+  {
+    "name": "Krul Bul",
+    "correct": 6,
+    "total": 6,
+    "percent": "100.00",
+    "avgTime": "1.59",
+    "range": 100,
+    "questionCount": 6,
+    "timestamp": "2025-05-16T01:05:58.734010"
+  },
+  {
+    "name": "Krul Bul",
+    "correct": 6,
+    "total": 6,
+    "percent": "100.00",
+    "avgTime": "1.59",
+    "range": 100,
+    "questionCount": 6,
+    "timestamp": "2025-05-16T01:05:58.938138"
+  }
+]

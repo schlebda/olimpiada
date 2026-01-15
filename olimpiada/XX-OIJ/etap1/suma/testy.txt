@@ -1,0 +1,353 @@
+TESTY - Parzysta suma
+=================
+
+=== Para 1 ===
+
+WEJŚCIE:
+4 7 2
+
+
+WYJŚCIE:
+TAK
+4 2
+
+
+=== Para 2 ===
+
+WEJŚCIE:
+8 3 11
+
+
+WYJŚCIE:
+TAK
+3 11
+
+
+=== Para 3 ===
+
+WEJŚCIE:
+2 4 6
+
+
+WYJŚCIE:
+TAK
+2 4
+
+
+=== Para 4 ===
+
+WEJŚCIE:
+1 3 5
+
+
+WYJŚCIE:
+TAK
+1 3
+
+
+=== Para 5 ===
+
+WEJŚCIE:
+10 20 30
+
+
+WYJŚCIE:
+TAK
+10 20
+
+
+=== Para 6 ===
+
+WEJŚCIE:
+7 9 13
+
+
+WYJŚCIE:
+TAK
+7 9
+
+
+=== Para 7 ===
+
+WEJŚCIE:
+1 2 3
+
+
+WYJŚCIE:
+TAK
+1 3
+
+
+=== Para 8 ===
+
+WEJŚCIE:
+100 200 300
+
+
+WYJŚCIE:
+TAK
+100 200
+
+
+=== Para 9 ===
+
+WEJŚCIE:
+15 27 41
+
+
+WYJŚCIE:
+TAK
+15 27
+
+
+=== Para 10 ===
+
+WEJŚCIE:
+2 8 4
+
+
+WYJŚCIE:
+TAK
+2 8
+
+
+=== Para 11 ===
+
+WEJŚCIE:
+5 11 17
+
+
+WYJŚCIE:
+TAK
+5 11
+
+
+=== Para 12 ===
+
+WEJŚCIE:
+1000000000 999999998 999999996
+
+
+WYJŚCIE:
+TAK
+1000000000 999999998
+
+
+=== Para 13 ===
+
+WEJŚCIE:
+999999999 999999997 999999995
+
+
+WYJŚCIE:
+TAK
+999999999 999999997
+
+
+=== Para 14 ===
+
+WEJŚCIE:
+2 3 5
+
+
+WYJŚCIE:
+TAK
+3 5
+
+
+=== Para 15 ===
+
+WEJŚCIE:
+10 15 20
+
+
+WYJŚCIE:
+TAK
+10 20
+
+
+=== Para 16 ===
+
+WEJŚCIE:
+7 14 21
+
+
+WYJŚCIE:
+TAK
+14 7
+
+
+=== Para 17 ===
+
+WEJŚCIE:
+1 1 1
+
+
+WYJŚCIE:
+TAK
+1 1
+
+
+=== Para 18 ===
+
+WEJŚCIE:
+2 2 2
+
+
+WYJŚCIE:
+TAK
+2 2
+
+
+=== Para 19 ===
+
+WEJŚCIE:
+5 7 2
+
+
+WYJŚCIE:
+TAK
+5 7
+
+
+=== Para 20 ===
+
+WEJŚCIE:
+100 101 102
+
+
+WYJŚCIE:
+TAK
+100 102
+
+
+=== Para 21 ===
+
+WEJŚCIE:
+50 51 100
+
+
+WYJŚCIE:
+TAK
+50 100
+
+
+=== Para 22 ===
+
+WEJŚCIE:
+999999999 1000000000 2
+
+
+WYJŚCIE:
+TAK
+999999999 1000000000
+
+
+=== Para 23 ===
+
+WEJŚCIE:
+8 16 32
+
+
+WYJŚCIE:
+TAK
+8 16
+
+
+=== Para 24 ===
+
+WEJŚCIE:
+3 9 15
+
+
+WYJŚCIE:
+TAK
+3 9
+
+
+=== Para 25 ===
+
+WEJŚCIE:
+1 4 7
+
+
+WYJŚCIE:
+TAK
+1 7
+
+
+=== Para 26 ===
+
+WEJÍCIE:
+500000000 500000002 500000004
+
+
+WYJŚCIE:
+TAK
+500000000 500000002
+
+
+=== Para 27 ===
+
+WEJŚCIE:
+123456789 234567891 345678912
+
+
+WYJŚCIE:
+TAK
+123456789 234567891
+
+
+=== Para 28 ===
+
+WEJŚCIE:
+6 12 18
+
+
+WYJŚCIE:
+TAK
+6 12
+
+
+=== Para 29 ===
+
+WEJŚCIE:
+11 13 17
+
+
+WYJŚCIE:
+TAK
+11 13
+
+
+=== Para 30 ===
+
+WEJŚCIE:
+1 1000000000 999999999
+
+
+WYJŚCIE:
+TAK
+1 999999999
+
+
+=== Para 31 ===
+
+WEJŚCIE:
+42 84 126
+
+
+WYJŚCIE:
+TAK
+42 84
+
+
+=== Para 32 ===
+
+WEJŚCIE:
+99 101 201
+
+
+WYJŚCIE:
+TAK
+99 101
